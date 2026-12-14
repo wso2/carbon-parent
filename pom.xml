@@ -49,6 +49,42 @@
     </developers>
 
     <repositories>
+        <!-- WSO2 read-only Nexus endpoints (artifact resolution during the Nexus 2 to Nexus 3 migration) -->
+        <repository>
+            <id>wso2-readonly-releases</id>
+            <name>WSO2 Read-only Releases Repository</name>
+            <url>https://readonly-maven.wso2.org/nexus/content/repositories/releases/</url>
+            <releases>
+                <enabled>true</enabled>
+                <updatePolicy>daily</updatePolicy>
+                <checksumPolicy>ignore</checksumPolicy>
+            </releases>
+        </repository>
+
+        <repository>
+            <id>wso2-readonly-snapshots</id>
+            <name>WSO2 Read-only Snapshot Repository</name>
+            <url>https://readonly-maven.wso2.org/nexus/content/repositories/snapshots/</url>
+            <snapshots>
+                <enabled>true</enabled>
+                <updatePolicy>daily</updatePolicy>
+            </snapshots>
+            <releases>
+                <enabled>false</enabled>
+            </releases>
+        </repository>
+
+        <repository>
+            <id>wso2-readonly-nexus-group</id>
+            <name>WSO2 Read-only Public Group</name>
+            <url>https://readonly-maven.wso2.org/nexus/content/groups/wso2-public/</url>
+            <releases>
+                <enabled>true</enabled>
+                <updatePolicy>daily</updatePolicy>
+                <checksumPolicy>ignore</checksumPolicy>
+            </releases>
+        </repository>
+
         <!-- WSO2 released artifact repository -->
         <repository>
             <id>wso2.releases</id>
@@ -85,9 +121,11 @@
                 <checksumPolicy>ignore</checksumPolicy>
             </releases>
         </repository>
+    </repositories>
 
+    <pluginRepositories>
         <!-- WSO2 read-only Nexus endpoints (artifact resolution during the Nexus 2 to Nexus 3 migration) -->
-        <repository>
+        <pluginRepository>
             <id>wso2-readonly-releases</id>
             <name>WSO2 Read-only Releases Repository</name>
             <url>https://readonly-maven.wso2.org/nexus/content/repositories/releases/</url>
@@ -96,9 +134,9 @@
                 <updatePolicy>daily</updatePolicy>
                 <checksumPolicy>ignore</checksumPolicy>
             </releases>
-        </repository>
+        </pluginRepository>
 
-        <repository>
+        <pluginRepository>
             <id>wso2-readonly-snapshots</id>
             <name>WSO2 Read-only Snapshot Repository</name>
             <url>https://readonly-maven.wso2.org/nexus/content/repositories/snapshots/</url>
@@ -109,9 +147,9 @@
             <releases>
                 <enabled>false</enabled>
             </releases>
-        </repository>
+        </pluginRepository>
 
-        <repository>
+        <pluginRepository>
             <id>wso2-readonly-nexus-group</id>
             <name>WSO2 Read-only Public Group</name>
             <url>https://readonly-maven.wso2.org/nexus/content/groups/wso2-public/</url>
@@ -120,10 +158,8 @@
                 <updatePolicy>daily</updatePolicy>
                 <checksumPolicy>ignore</checksumPolicy>
             </releases>
-        </repository>
-    </repositories>
+        </pluginRepository>
 
-    <pluginRepositories>
         <pluginRepository>
             <id>wso2.releases</id>
             <name>WSO2 Releases Repository</name>
@@ -152,42 +188,6 @@
             <id>wso2-nexus</id>
             <name>WSO2 internal Repository</name>
             <url>https://maven.wso2.org/nexus/repository/wso2-public/</url>
-            <releases>
-                <enabled>true</enabled>
-                <updatePolicy>daily</updatePolicy>
-                <checksumPolicy>ignore</checksumPolicy>
-            </releases>
-        </pluginRepository>
-
-        <!-- WSO2 read-only Nexus endpoints (artifact resolution during the Nexus 2 to Nexus 3 migration) -->
-        <pluginRepository>
-            <id>wso2-readonly-releases</id>
-            <name>WSO2 Read-only Releases Repository</name>
-            <url>https://readonly-maven.wso2.org/nexus/content/repositories/releases/</url>
-            <releases>
-                <enabled>true</enabled>
-                <updatePolicy>daily</updatePolicy>
-                <checksumPolicy>ignore</checksumPolicy>
-            </releases>
-        </pluginRepository>
-
-        <pluginRepository>
-            <id>wso2-readonly-snapshots</id>
-            <name>WSO2 Read-only Snapshot Repository</name>
-            <url>https://readonly-maven.wso2.org/nexus/content/repositories/snapshots/</url>
-            <snapshots>
-                <enabled>true</enabled>
-                <updatePolicy>daily</updatePolicy>
-            </snapshots>
-            <releases>
-                <enabled>false</enabled>
-            </releases>
-        </pluginRepository>
-
-        <pluginRepository>
-            <id>wso2-readonly-nexus-group</id>
-            <name>WSO2 Read-only Public Group</name>
-            <url>https://readonly-maven.wso2.org/nexus/content/groups/wso2-public/</url>
             <releases>
                 <enabled>true</enabled>
                 <updatePolicy>daily</updatePolicy>
